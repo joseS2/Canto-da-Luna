@@ -1,1 +1,1 @@
-{"id":"cmd-teste-001","pin":"1234","action":"show_message","text":"Oi Sofy! A Luna conseguiu falar com a TV!","seconds":15}
+{"id":"cmd-teste-002","pin":"1234","action":"volume_set","volume":50}
